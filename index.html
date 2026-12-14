@@ -33,7 +33,7 @@
     }
 
     .ticket-top {
-      padding: 20px 20px 24px 20px;
+      padding: 20px 20px 22px 20px;
       position: relative;
     }
 
@@ -41,7 +41,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
 
     .company-info {
@@ -52,7 +52,7 @@
 
     .company-logo {
       width: 58px;
-      height: 36px;
+      height: 38px;
       flex-shrink: 0;
       display: flex;
       align-items: center;
@@ -105,8 +105,8 @@
     }
 
     .value-board {
-      color: #4a4a4a;
-      font-size: 20px;
+      color: #222222;
+      font-size: 21px;
       font-weight: 600;
       cursor: pointer;
       padding: 2px 6px;
@@ -144,16 +144,16 @@
     .cutout.right { right: -10px; }
 
     .ticket-bottom {
-      padding: 20px 20px 30px 20px;
+      padding: 18px 20px 26px 20px;
       display: flex;
       flex-direction: column;
       align-items: center;
     }
 
     .mascot-wrap {
-      width: 86px;
-      height: 86px;
-      margin-bottom: 16px;
+      width: 90px;
+      height: 90px;
+      margin-bottom: 14px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -162,11 +162,11 @@
     .qr-btn {
       width: 100%;
       max-width: 260px;
-      padding: 12px 20px;
+      padding: 11px 20px;
       background-color: #ffffff;
-      border: 1.5px solid #8c8c8c;
+      border: 1.5px solid #4c9a45;
       border-radius: 8px;
-      color: #555555;
+      color: #3d8b37;
       font-size: 16px;
       font-weight: 500;
       display: flex;
@@ -174,18 +174,18 @@
       justify-content: center;
       gap: 8px;
       cursor: pointer;
-      margin-bottom: 28px;
+      margin-bottom: 26px;
     }
 
     .qr-btn:active {
-      background-color: #f5f5f5;
+      background-color: #f2f9f2;
     }
 
     .qr-box-container {
       display: none;
       flex-direction: column;
       align-items: center;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       padding: 14px;
       background: #ffffff;
       border-radius: 12px;
@@ -222,27 +222,27 @@
       width: 100%;
       display: flex;
       justify-content: space-between;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       text-align: center;
     }
 
     .summary-col {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 6px;
     }
 
     .summary-col:first-child { text-align: left; }
     .summary-col:last-child { text-align: right; }
 
     .summary-label {
-      color: #7a7a7a;
-      font-size: 15px;
+      color: #8c8c8c;
+      font-size: 14.5px;
     }
 
     .summary-value {
       color: #222222;
-      font-size: 17px;
+      font-size: 16.5px;
       font-weight: 500;
     }
 
@@ -250,30 +250,42 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 6px;
+      gap: 8px;
       width: 100%;
     }
 
-    .timer-caption {
-      font-size: 14px;
-      color: #7a7a7a;
+    .ticket-type-title {
+      font-size: 17px;
+      color: #222222;
+      font-weight: 400;
     }
 
     .timer-value {
-      font-size: 30px;
+      font-size: 26px;
       font-weight: 600;
-      color: #27ae60;
+      color: #3d8b37;
       font-variant-numeric: tabular-nums;
       letter-spacing: 0.5px;
+      margin: 2px 0 4px 0;
+    }
+
+    .ticket-badge {
+      background-color: #e4f3e2;
+      color: #3d8b37;
+      font-size: 15px;
+      font-weight: 500;
+      padding: 5px 14px;
+      border-radius: 6px;
+      display: inline-block;
     }
 
     .footer-note {
-      margin-top: 16px;
+      margin-top: 14px;
       color: #6b8888;
-      font-size: 13px;
+      font-size: 12.5px;
       text-align: center;
-      max-width: 300px;
-      line-height: 1.4;
+      max-width: 280px;
+      line-height: 1.35;
     }
 
     /* Модальне вікно "Додаткові дані" */
@@ -375,30 +387,39 @@
     <div class="ticket-top">
       <div class="header">
         <div class="company-info">
-          <!-- Вбудований логотип Вінницької мережі громадського транспорту -->
+          <!-- Логотип "Вінницька мережа громадського транспорту" -->
           <div class="company-logo">
-            <svg width="58" height="36" viewBox="0 0 120 74" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <!-- Герб зліва -->
-              <path d="M6 18H26V36C26 45 16 51 16 51C16 51 6 45 6 36V18Z" fill="#FFFFFF" stroke="#8B1A1A" stroke-width="2.5"/>
-              <path d="M16 22V41M12 26H20M10 35C10 40 22 40 22 35" stroke="#8B1A1A" stroke-width="2.2" stroke-linecap="round"/>
-              <path d="M10 43L22 38M22 43L10 38" stroke="#8B1A1A" stroke-width="1.8" stroke-linecap="round"/>
-              <!-- Текст -->
-              <text x="31" y="25" fill="#8B1A1A" font-size="7.5" font-weight="800" font-family="Arial, sans-serif">ВІННИЦЬКА</text>
-              <text x="31" y="34" fill="#8B1A1A" font-size="7.5" font-weight="800" font-family="Arial, sans-serif">МЕРЕЖА</text>
-              <text x="31" y="43" fill="#8B1A1A" font-size="7.2" font-weight="800" font-family="Arial, sans-serif">ГРОМАДСЬКОГО</text>
-              <text x="31" y="52" fill="#8B1A1A" font-size="7.5" font-weight="800" font-family="Arial, sans-serif">ТРАНСПОРТУ</text>
-              <line x1="6" y1="13" x2="78" y2="16" stroke="#8B1A1A" stroke-width="2"/>
-              <!-- Кольорова зірка транспорту -->
-              <path d="M88 6L102 22L88 34L76 22Z" fill="#0088CC"/>
-              <path d="M64 36L78 24L90 36L78 48Z" fill="#C02026"/>
-              <path d="M100 24L114 36L100 48L88 36Z" fill="#F39C12"/>
-              <path d="M88 38L100 50L88 68L76 50Z" fill="#27AE60"/>
-              <!-- Іконки транспорту всередині ромбів -->
-              <rect x="85" y="16" width="7" height="9" rx="1.5" fill="#FFFFFF"/>
-              <rect x="74" y="32" width="7" height="8" rx="1.5" fill="#FFFFFF"/>
-              <rect x="97" y="32" width="7" height="8" rx="1.5" fill="#FFFFFF"/>
-              <rect x="85" y="47" width="7" height="9" rx="1.5" fill="#FFFFFF"/>
-              <circle cx="80" cy="22" r="4.5" fill="#6C7A89"/>
+            <svg width="58" height="38" viewBox="0 0 136 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g transform="skewY(3)">
+                <!-- Герб зліва -->
+                <path d="M4 22H26V43C26 53 15 60 15 60C15 60 4 53 4 43V22Z" fill="#FFFFFF" stroke="#8B1A1A" stroke-width="2.4"/>
+                <path d="M15 26V48M10.5 31H19.5M8.5 41C8.5 47 21.5 47 21.5 41" stroke="#8B1A1A" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M8.5 51L21.5 45M21.5 51L8.5 45" stroke="#8B1A1A" stroke-width="1.8" stroke-linecap="round"/>
+                <!-- Верхня лінія -->
+                <line x1="4" y1="16" x2="84" y2="16" stroke="#8B1A1A" stroke-width="2.2"/>
+                <!-- Текст -->
+                <text x="31" y="29" fill="#8B1A1A" font-size="8.2" font-weight="800" font-family="Arial, sans-serif">ВІННИЦЬКА</text>
+                <text x="31" y="39" fill="#8B1A1A" font-size="8.2" font-weight="800" font-family="Arial, sans-serif">МЕРЕЖА</text>
+                <text x="31" y="49" fill="#8B1A1A" font-size="7.8" font-weight="800" font-family="Arial, sans-serif">ГРОМАДСЬКОГО</text>
+                <text x="31" y="59" fill="#8B1A1A" font-size="8.2" font-weight="800" font-family="Arial, sans-serif">ТРАНСПОРТУ</text>
+              </g>
+              <!-- Кольорова зірка транспорту праворуч -->
+              <line x1="90" y1="18" x2="100" y2="3" stroke="#8B1A1A" stroke-width="2" stroke-linecap="round"/>
+              <!-- Синій ромб (верхній) -->
+              <path d="M106 10L121 28L106 42L93 28Z" fill="#0088CC"/>
+              <rect x="103" y="21" width="7" height="10" rx="1.5" fill="#FFFFFF"/>
+              <line x1="104" y1="19" x2="109" y2="19" stroke="#FFFFFF" stroke-width="1.3"/>
+              <!-- Червоний ромб (лівий) -->
+              <path d="M77 44L92 31L105 44L92 57Z" fill="#C02026"/>
+              <rect x="88.5" y="39" width="7" height="9" rx="1.5" fill="#FFFFFF"/>
+              <!-- Жовтий ромб (правий) -->
+              <path d="M119 31L134 44L119 57L106 44Z" fill="#F39C12"/>
+              <rect x="115.5" y="39" width="7" height="9" rx="1.5" fill="#FFFFFF"/>
+              <!-- Зелений ромб (нижній) -->
+              <path d="M105 46L118 60L105 80L92 60Z" fill="#27AE60"/>
+              <rect x="101.5" y="55" width="7" height="10" rx="1.5" fill="#FFFFFF"/>
+              <!-- Сіре коло в стику -->
+              <circle cx="91" cy="24" r="5.5" fill="#6E7781"/>
             </svg>
           </div>
           <div class="company-name">КП Вінницька транспортна компанія</div>
@@ -408,12 +429,12 @@
 
       <div class="details-row">
         <span class="label">Серія</span>
-        <span class="value-series" id="series-number">PB №849201743</span>
+        <span class="value-series" id="series-number">PB №45222070</span>
       </div>
 
       <div class="details-row">
         <span class="label">Бортовий номер</span>
-        <span class="value-board" id="board-number" title="Натисніть, щоб змінити">016</span>
+        <span class="value-board" id="board-number" title="Натисніть, щоб змінити">013</span>
       </div>
     </div>
 
@@ -424,54 +445,84 @@
     </div>
 
     <div class="ticket-bottom">
-      <!-- Вбудований зелений персонаж ПриватБанку з QR -->
+      <!-- Центральний зелений персонаж ПриватБанку з табличкою QR -->
       <div class="mascot-wrap" id="mascot-el">
-        <svg width="86" height="86" viewBox="0 0 110 110" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <!-- Тінь -->
-          <ellipse cx="64" cy="96" rx="22" ry="4" fill="#E8ECEF"/>
-          <!-- Ноги -->
-          <path d="M62 66L58 92H51C49 92 49 95 52 95H61C63 95 63 92 62 91L66 66" fill="#333333"/>
-          <path d="M76 66L77 92H83C85 92 85 95 82 95H74C72 95 72 92 73 91L72 66" fill="#333333"/>
-          <!-- Зелене тіло-картка -->
-          <rect x="52" y="16" width="38" height="52" rx="6" fill="url(#cardGrad)"/>
-          <!-- Міні-логотип на картці -->
-          <path d="M57 56H64V63H61V59H57V56Z" fill="#469B32"/>
-          <rect x="57" y="60" width="3" height="3" fill="#2E6B20"/>
-          <!-- Очі та посмішка -->
-          <rect x="61" y="24" width="6" height="2" rx="1" fill="#2D4A22"/>
-          <rect x="74" y="24" width="6" height="2" rx="1" fill="#2D4A22"/>
-          <ellipse cx="64" cy="31" rx="2.8" ry="3.5" fill="#FFFFFF"/>
-          <circle cx="64.8" cy="31" r="1.6" fill="#222222"/>
-          <ellipse cx="77" cy="31" rx="2.8" ry="3.5" fill="#FFFFFF"/>
-          <circle cx="77.8" cy="31" r="1.6" fill="#222222"/>
-          <path d="M68 39C70 41.5 74 41.5 76 39" stroke="#2D4A22" stroke-width="2" stroke-linecap="round"/>
-          <!-- Права рука -->
-          <path d="M90 42C95 48 95 54 88 56H81" stroke="#333333" stroke-width="2.6" stroke-linecap="round"/>
-          <!-- Ліва рука на QR-коді -->
-          <path d="M52 43C48 51 43 54 37 54" stroke="#333333" stroke-width="2.6" stroke-linecap="round"/>
-          <!-- Табличка з QR-кодом -->
-          <rect x="12" y="54" width="42" height="42" rx="7" fill="#E6E9EF" stroke="#7180B9" stroke-width="2.5"/>
-          <rect x="18" y="60" width="9" height="9" stroke="#222222" stroke-width="2"/>
-          <rect x="21" y="63" width="3" height="3" fill="#222222"/>
-          <rect x="39" y="60" width="9" height="9" stroke="#222222" stroke-width="2"/>
-          <rect x="42" y="63" width="3" height="3" fill="#222222"/>
-          <rect x="18" y="81" width="9" height="9" stroke="#222222" stroke-width="2"/>
-          <rect x="21" y="84" width="3" height="3" fill="#222222"/>
-          <rect x="31" y="61" width="4" height="4" fill="#222222"/>
-          <rect x="31" y="69" width="4" height="8" fill="#222222"/>
-          <rect x="38" y="74" width="9" height="4" fill="#222222"/>
-          <rect x="32" y="82" width="6" height="7" fill="#222222"/>
-          <rect x="42" y="83" width="5" height="6" fill="#222222"/>
+        <svg width="90" height="90" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-            <linearGradient id="cardGrad" x1="52" y1="16" x2="90" y2="68" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#76C843"/>
-              <stop offset="1" stop-color="#58B031"/>
+            <linearGradient id="cardGrad" x1="56" y1="16" x2="100" y2="76" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#78CA44"/>
+              <stop offset="1" stop-color="#55AE2F"/>
+            </linearGradient>
+            <linearGradient id="qrPlateBorder" x1="12" y1="58" x2="62" y2="108" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#7C8CE0"/>
+              <stop offset="1" stop-color="#5867B8"/>
             </linearGradient>
           </defs>
+
+          <!-- Тінь під ногами -->
+          <ellipse cx="75" cy="107" rx="22" ry="3.5" fill="#ECEFF2"/>
+
+          <!-- Ноги -->
+          <path d="M68 74L64 103H57C54.5 103 54.5 106.5 57.5 106.5H67C69 106.5 69.5 103.5 68.5 102L72.5 74" fill="#2E3133"/>
+          <path d="M84 74L85 103H92C94.5 103 94.5 106.5 91.5 106.5H82C80 106.5 79.5 103.5 80.5 102L79.5 74" fill="#2E3133"/>
+
+          <!-- Тіло-картка -->
+          <rect x="57" y="16" width="42" height="58" rx="6" fill="url(#cardGrad)"/>
+          <rect x="57" y="16" width="42" height="58" rx="6" stroke="#4D9E2A" stroke-width="0.8"/>
+
+          <!-- Міні-логотип на картці зліва знизу -->
+          <path d="M62 63H70V71H66.5V66.5H62V63Z" fill="#469629"/>
+          <rect x="62" y="67.5" width="3.5" height="3.5" fill="#2F6B1B"/>
+
+          <!-- Брови -->
+          <rect x="66" y="25" width="6.5" height="2.2" rx="1.1" fill="#2A451E"/>
+          <rect x="81" y="25" width="6.5" height="2.2" rx="1.1" fill="#2A451E"/>
+
+          <!-- Очі -->
+          <ellipse cx="69.2" cy="33" rx="3" ry="3.8" fill="#FFFFFF"/>
+          <circle cx="70" cy="33" r="1.8" fill="#1E2022"/>
+          <circle cx="70.6" cy="32.2" r="0.6" fill="#FFFFFF"/>
+
+          <ellipse cx="84.2" cy="33" rx="3" ry="3.8" fill="#FFFFFF"/>
+          <circle cx="85" cy="33" r="1.8" fill="#1E2022"/>
+          <circle cx="85.6" cy="32.2" r="0.6" fill="#FFFFFF"/>
+
+          <!-- Посмішка -->
+          <path d="M74 42C76.2 44.5 80.2 44.5 82.5 42" stroke="#2A451E" stroke-width="2.2" stroke-linecap="round"/>
+
+          <!-- Права рука зігнута до грудей -->
+          <path d="M99 45C104 51 104 57 96 59H84" stroke="#2E3133" stroke-width="2.8" stroke-linecap="round"/>
+          <circle cx="83" cy="59" r="2.6" fill="#2E3133"/>
+
+          <!-- Ліва рука тримає рамку QR -->
+          <path d="M57 46C52 55 47 59 38 59" stroke="#2E3133" stroke-width="2.8" stroke-linecap="round"/>
+          <ellipse cx="37" cy="59" rx="3.5" ry="2.2" fill="#2E3133"/>
+
+          <!-- Квадратний бейдж QR-коду -->
+          <rect x="12" y="59" width="48" height="48" rx="8" fill="#E3E6EC" stroke="url(#qrPlateBorder)" stroke-width="3"/>
+          <!-- Кутові маркери QR -->
+          <rect x="19" y="66" width="10" height="10" stroke="#222222" stroke-width="2.2"/>
+          <rect x="22.5" y="69.5" width="3" height="3" fill="#222222"/>
+
+          <rect x="43" y="66" width="10" height="10" stroke="#222222" stroke-width="2.2"/>
+          <rect x="46.5" y="69.5" width="3" height="3" fill="#222222"/>
+
+          <rect x="19" y="90" width="10" height="10" stroke="#222222" stroke-width="2.2"/>
+          <rect x="22.5" y="93.5" width="3" height="3" fill="#222222"/>
+
+          <!-- Пікселі всередині міні-QR -->
+          <rect x="33" y="67" width="3.5" height="3.5" fill="#222222"/>
+          <rect x="33" y="74" width="3.5" height="8" fill="#222222"/>
+          <rect x="20" y="81" width="6" height="3.5" fill="#222222"/>
+          <rect x="29" y="81" width="11" height="3.5" fill="#222222"/>
+          <rect x="44" y="80" width="8" height="3.5" fill="#222222"/>
+          <rect x="34" y="88" width="6" height="6" fill="#222222"/>
+          <rect x="42" y="92" width="5" height="7" fill="#222222"/>
+          <rect x="49" y="87" width="4" height="8" fill="#222222"/>
         </svg>
       </div>
 
-      <!-- Блок з робочим QR-кодом на рікрол -->
+      <!-- Контейнер із робочим QR-кодом на рікрол -->
       <div class="qr-box-container" id="qr-container">
         <div class="qr-wrapper">
           <div id="qrcode"></div>
@@ -491,7 +542,7 @@
       <div class="summary-grid">
         <div class="summary-col">
           <span class="summary-label">Дата</span>
-          <span class="summary-value" id="ticket-date">11 груд. 15:24</span>
+          <span class="summary-value" id="ticket-date">14 груд. 10:50</span>
         </div>
         <div class="summary-col">
           <span class="summary-label">Сума</span>
@@ -504,8 +555,9 @@
       </div>
 
       <div class="timer-block">
-        <span class="timer-caption" id="timer-caption">Квиток дійсний</span>
-        <span class="timer-value" id="countdown">59:59</span>
+        <div class="ticket-type-title">Квиток разового використання</div>
+        <div class="timer-value" id="countdown">58:03</div>
+        <div class="ticket-badge" id="ticket-badge">Квиток Проїзд</div>
       </div>
     </div>
   </div>
@@ -562,8 +614,8 @@
   </div>
 
   <script>
-    // 1. Випадкова 9-значна серія при кожному відкритті
-    const randomNum = Math.floor(100000000 + Math.random() * 900000000);
+    // 1. Випадкова 8-значна серія, що починається на 4 (як у реальних квитках PB №45222070)
+    const randomNum = Math.floor(40000000 + Math.random() * 9999999);
     document.getElementById('series-number').textContent = `PB №${randomNum}`;
 
     // 2. Редагування бортового номера по натисканню
@@ -579,7 +631,7 @@
       }
     });
 
-    // 3. Генерація QR-коду на рікрол
+    // 3. Генерація старого QR-коду на рікрол
     new QRCode(document.getElementById("qrcode"), {
       text: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
       width: 200,
@@ -602,24 +654,24 @@
       qrBtnArrow.textContent = isOpen ? '‹' : '›';
     });
 
-    // 4. Поточна дата та час
+    // 4. Дата (на 2 хвилини раніше поточного часу, щоб виглядало природніше) & Таймер (58:03)
     const months = ['січ.', 'лют.', 'бер.', 'квіт.', 'трав.', 'черв.', 'лип.', 'серп.', 'вер.', 'жовт.', 'лист.', 'груд.'];
-    const now = new Date();
+    const purchaseTime = new Date(Date.now() - 2 * 60 * 1000);
     document.getElementById('ticket-date').textContent =
-      `${now.getDate()} ${months[now.getMonth()]} ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+      `${purchaseTime.getDate()} ${months[purchaseTime.getMonth()]} ${String(purchaseTime.getHours()).padStart(2, '0')}:${String(purchaseTime.getMinutes()).padStart(2, '0')}`;
 
-    // 5. Зворотний відлік
-    let timeLeft = 59 * 60 + 59;
+    let timeLeft = 58 * 60 + 3;
     const countdownEl = document.getElementById('countdown');
-    const captionEl = document.getElementById('timer-caption');
+    const badgeEl = document.getElementById('ticket-badge');
 
     const interval = setInterval(() => {
       timeLeft--;
       if (timeLeft <= 0) {
         clearInterval(interval);
-        captionEl.style.display = 'none';
         countdownEl.textContent = 'Недійсний';
         countdownEl.style.color = '#666666';
+        badgeEl.style.backgroundColor = '#eeeeee';
+        badgeEl.style.color = '#666666';
         return;
       }
       const m = String(Math.floor(timeLeft / 60)).padStart(2, '0');
@@ -627,7 +679,7 @@
       countdownEl.textContent = `${m}:${s}`;
     }, 1000);
 
-    // 6. Модальне вікно "Додаткові дані"
+    // 5. Модальне вікно "Додаткові дані"
     const infoModal = document.getElementById('info-modal');
     document.getElementById('open-info-btn').addEventListener('click', () => infoModal.classList.add('active'));
     const closeModal = () => infoModal.classList.remove('active');
