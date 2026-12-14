@@ -104,18 +104,22 @@
       font-weight: 500;
     }
 
+    .editable-value {
+      cursor: pointer;
+      padding: 2px 6px;
+      border-radius: 6px;
+      transition: background-color 0.15s;
+    }
+
+    .editable-value:active {
+      background-color: #f0f0f0;
+    }
+
     .value-board {
       color: #222222;
       font-size: 21px;
       font-weight: 600;
-      cursor: pointer;
-      padding: 2px 6px;
       margin-right: -6px;
-      border-radius: 6px;
-    }
-
-    .value-board:active {
-      background-color: #f0f0f0;
     }
 
     .divider-wrapper {
@@ -244,6 +248,10 @@
       color: #222222;
       font-size: 16.5px;
       font-weight: 500;
+    }
+
+    .summary-col:last-child .editable-value {
+      margin-right: -6px;
     }
 
     .timer-block {
@@ -387,38 +395,28 @@
     <div class="ticket-top">
       <div class="header">
         <div class="company-info">
-          <!-- Логотип "Вінницька мережа громадського транспорту" -->
           <div class="company-logo">
             <svg width="58" height="38" viewBox="0 0 136 88" fill="none" xmlns="http://www.w3.org/2000/svg">
               <g transform="skewY(3)">
-                <!-- Герб зліва -->
                 <path d="M4 22H26V43C26 53 15 60 15 60C15 60 4 53 4 43V22Z" fill="#FFFFFF" stroke="#8B1A1A" stroke-width="2.4"/>
                 <path d="M15 26V48M10.5 31H19.5M8.5 41C8.5 47 21.5 47 21.5 41" stroke="#8B1A1A" stroke-width="2.2" stroke-linecap="round"/>
                 <path d="M8.5 51L21.5 45M21.5 51L8.5 45" stroke="#8B1A1A" stroke-width="1.8" stroke-linecap="round"/>
-                <!-- Верхня лінія -->
                 <line x1="4" y1="16" x2="84" y2="16" stroke="#8B1A1A" stroke-width="2.2"/>
-                <!-- Текст -->
                 <text x="31" y="29" fill="#8B1A1A" font-size="8.2" font-weight="800" font-family="Arial, sans-serif">ВІННИЦЬКА</text>
                 <text x="31" y="39" fill="#8B1A1A" font-size="8.2" font-weight="800" font-family="Arial, sans-serif">МЕРЕЖА</text>
                 <text x="31" y="49" fill="#8B1A1A" font-size="7.8" font-weight="800" font-family="Arial, sans-serif">ГРОМАДСЬКОГО</text>
                 <text x="31" y="59" fill="#8B1A1A" font-size="8.2" font-weight="800" font-family="Arial, sans-serif">ТРАНСПОРТУ</text>
               </g>
-              <!-- Кольорова зірка транспорту праворуч -->
               <line x1="90" y1="18" x2="100" y2="3" stroke="#8B1A1A" stroke-width="2" stroke-linecap="round"/>
-              <!-- Синій ромб (верхній) -->
               <path d="M106 10L121 28L106 42L93 28Z" fill="#0088CC"/>
               <rect x="103" y="21" width="7" height="10" rx="1.5" fill="#FFFFFF"/>
               <line x1="104" y1="19" x2="109" y2="19" stroke="#FFFFFF" stroke-width="1.3"/>
-              <!-- Червоний ромб (лівий) -->
               <path d="M77 44L92 31L105 44L92 57Z" fill="#C02026"/>
               <rect x="88.5" y="39" width="7" height="9" rx="1.5" fill="#FFFFFF"/>
-              <!-- Жовтий ромб (правий) -->
               <path d="M119 31L134 44L119 57L106 44Z" fill="#F39C12"/>
               <rect x="115.5" y="39" width="7" height="9" rx="1.5" fill="#FFFFFF"/>
-              <!-- Зелений ромб (нижній) -->
               <path d="M105 46L118 60L105 80L92 60Z" fill="#27AE60"/>
               <rect x="101.5" y="55" width="7" height="10" rx="1.5" fill="#FFFFFF"/>
-              <!-- Сіре коло в стику -->
               <circle cx="91" cy="24" r="5.5" fill="#6E7781"/>
             </svg>
           </div>
@@ -434,7 +432,7 @@
 
       <div class="details-row">
         <span class="label">Бортовий номер</span>
-        <span class="value-board" id="board-number" title="Натисніть, щоб змінити">013</span>
+        <span class="value-board editable-value" id="board-number" title="Натисніть, щоб змінити">013</span>
       </div>
     </div>
 
@@ -445,7 +443,6 @@
     </div>
 
     <div class="ticket-bottom">
-      <!-- Центральний зелений персонаж ПриватБанку з табличкою QR -->
       <div class="mascot-wrap" id="mascot-el">
         <svg width="90" height="90" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
@@ -458,59 +455,33 @@
               <stop offset="1" stop-color="#5867B8"/>
             </linearGradient>
           </defs>
-
-          <!-- Тінь під ногами -->
           <ellipse cx="75" cy="107" rx="22" ry="3.5" fill="#ECEFF2"/>
-
-          <!-- Ноги -->
           <path d="M68 74L64 103H57C54.5 103 54.5 106.5 57.5 106.5H67C69 106.5 69.5 103.5 68.5 102L72.5 74" fill="#2E3133"/>
           <path d="M84 74L85 103H92C94.5 103 94.5 106.5 91.5 106.5H82C80 106.5 79.5 103.5 80.5 102L79.5 74" fill="#2E3133"/>
-
-          <!-- Тіло-картка -->
           <rect x="57" y="16" width="42" height="58" rx="6" fill="url(#cardGrad)"/>
           <rect x="57" y="16" width="42" height="58" rx="6" stroke="#4D9E2A" stroke-width="0.8"/>
-
-          <!-- Міні-логотип на картці зліва знизу -->
           <path d="M62 63H70V71H66.5V66.5H62V63Z" fill="#469629"/>
           <rect x="62" y="67.5" width="3.5" height="3.5" fill="#2F6B1B"/>
-
-          <!-- Брови -->
           <rect x="66" y="25" width="6.5" height="2.2" rx="1.1" fill="#2A451E"/>
           <rect x="81" y="25" width="6.5" height="2.2" rx="1.1" fill="#2A451E"/>
-
-          <!-- Очі -->
           <ellipse cx="69.2" cy="33" rx="3" ry="3.8" fill="#FFFFFF"/>
           <circle cx="70" cy="33" r="1.8" fill="#1E2022"/>
           <circle cx="70.6" cy="32.2" r="0.6" fill="#FFFFFF"/>
-
           <ellipse cx="84.2" cy="33" rx="3" ry="3.8" fill="#FFFFFF"/>
           <circle cx="85" cy="33" r="1.8" fill="#1E2022"/>
           <circle cx="85.6" cy="32.2" r="0.6" fill="#FFFFFF"/>
-
-          <!-- Посмішка -->
           <path d="M74 42C76.2 44.5 80.2 44.5 82.5 42" stroke="#2A451E" stroke-width="2.2" stroke-linecap="round"/>
-
-          <!-- Права рука зігнута до грудей -->
           <path d="M99 45C104 51 104 57 96 59H84" stroke="#2E3133" stroke-width="2.8" stroke-linecap="round"/>
           <circle cx="83" cy="59" r="2.6" fill="#2E3133"/>
-
-          <!-- Ліва рука тримає рамку QR -->
           <path d="M57 46C52 55 47 59 38 59" stroke="#2E3133" stroke-width="2.8" stroke-linecap="round"/>
           <ellipse cx="37" cy="59" rx="3.5" ry="2.2" fill="#2E3133"/>
-
-          <!-- Квадратний бейдж QR-коду -->
           <rect x="12" y="59" width="48" height="48" rx="8" fill="#E3E6EC" stroke="url(#qrPlateBorder)" stroke-width="3"/>
-          <!-- Кутові маркери QR -->
           <rect x="19" y="66" width="10" height="10" stroke="#222222" stroke-width="2.2"/>
           <rect x="22.5" y="69.5" width="3" height="3" fill="#222222"/>
-
           <rect x="43" y="66" width="10" height="10" stroke="#222222" stroke-width="2.2"/>
           <rect x="46.5" y="69.5" width="3" height="3" fill="#222222"/>
-
           <rect x="19" y="90" width="10" height="10" stroke="#222222" stroke-width="2.2"/>
           <rect x="22.5" y="93.5" width="3" height="3" fill="#222222"/>
-
-          <!-- Пікселі всередині міні-QR -->
           <rect x="33" y="67" width="3.5" height="3.5" fill="#222222"/>
           <rect x="33" y="74" width="3.5" height="8" fill="#222222"/>
           <rect x="20" y="81" width="6" height="3.5" fill="#222222"/>
@@ -522,7 +493,6 @@
         </svg>
       </div>
 
-      <!-- Контейнер із робочим QR-кодом на рікрол -->
       <div class="qr-box-container" id="qr-container">
         <div class="qr-wrapper">
           <div id="qrcode"></div>
@@ -546,11 +516,11 @@
         </div>
         <div class="summary-col">
           <span class="summary-label">Сума</span>
-          <span class="summary-value">25</span>
+          <span class="summary-value editable-value" id="ticket-amount" title="Натисніть, щоб змінити">25</span>
         </div>
         <div class="summary-col">
           <span class="summary-label">Квитків</span>
-          <span class="summary-value">1</span>
+          <span class="summary-value editable-value" id="ticket-count" title="Натисніть, щоб змінити">1</span>
         </div>
       </div>
 
@@ -614,14 +584,22 @@
   </div>
 
   <script>
-    // 1. Випадкова 8-значна серія, що починається на 4 (як у реальних квитках PB №45222070)
+    // 1. Випадкова 8-значна серія
     const randomNum = Math.floor(40000000 + Math.random() * 9999999);
     document.getElementById('series-number').textContent = `PB №${randomNum}`;
 
-    // 2. Редагування бортового номера по натисканню
+    // 2. Редагування бортового номера, суми та кількості квитків по натисканню
     const boardEl = document.getElementById('board-number');
+    const amountEl = document.getElementById('ticket-amount');
+    const countEl = document.getElementById('ticket-count');
+
     const savedBoard = localStorage.getItem('prank_board_number');
+    const savedAmount = localStorage.getItem('prank_ticket_amount');
+    const savedCount = localStorage.getItem('prank_ticket_count');
+
     if (savedBoard) boardEl.textContent = savedBoard;
+    if (savedAmount) amountEl.textContent = savedAmount;
+    if (savedCount) countEl.textContent = savedCount;
 
     boardEl.addEventListener('click', () => {
       const input = prompt('Введіть бортовий номер:', boardEl.textContent);
@@ -631,7 +609,32 @@
       }
     });
 
-    // 3. Генерація старого QR-коду на рікрол
+    amountEl.addEventListener('click', () => {
+      const input = prompt('Введіть суму:', amountEl.textContent);
+      if (input !== null && input.trim() !== '') {
+        amountEl.textContent = input.trim();
+        localStorage.setItem('prank_ticket_amount', input.trim());
+      }
+    });
+
+    countEl.addEventListener('click', () => {
+      const input = prompt('Введіть кількість квитків:', countEl.textContent);
+      if (input !== null && input.trim() !== '') {
+        const val = input.trim();
+        countEl.textContent = val;
+        localStorage.setItem('prank_ticket_count', val);
+
+        // Якщо введено число, автоматично перераховуємо суму (по 25 за квиток)
+        const numCount = parseInt(val, 10);
+        if (!isNaN(numCount) && numCount > 0) {
+          const newAmount = String(numCount * 25);
+          amountEl.textContent = newAmount;
+          localStorage.setItem('prank_ticket_amount', newAmount);
+        }
+      }
+    });
+
+    // 3. Генерація QR-коду на рікрол
     new QRCode(document.getElementById("qrcode"), {
       text: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
       width: 200,
@@ -654,7 +657,7 @@
       qrBtnArrow.textContent = isOpen ? '‹' : '›';
     });
 
-    // 4. Дата (на 2 хвилини раніше поточного часу, щоб виглядало природніше) & Таймер (58:03)
+    // 4. Дата (на 2 хвилини раніше поточного часу) & Таймер (58:03)
     const months = ['січ.', 'лют.', 'бер.', 'квіт.', 'трав.', 'черв.', 'лип.', 'серп.', 'вер.', 'жовт.', 'лист.', 'груд.'];
     const purchaseTime = new Date(Date.now() - 2 * 60 * 1000);
     document.getElementById('ticket-date').textContent =
